@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="10/11/26||10:21:07" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.0.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Franka_Research_3_v2_moded" uid="Franka_Research_3_v2_moded" version="1313">
+<AssemblyFile name="Franka_Research_3_v2_moded.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Franka_Research_3_v2_BaseLink_Base-1" uid="Franka_Research_3_v2_BaseLink_Base-1" entityUid="Franka_Research_3_v2_BaseLink_Base*:*Standard">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_LowerArm-1" uid="Franka_Research_3_v2_Link_LowerArm-1" entityUid="Franka_Research_3_v2_Link_LowerArm*:*Standard">
+<Transform>
+<Rotation>1.0491607582707729e-14 -2.6766239851495944e-16 1.0000000000000002 4.3718440890885699e-16 1 2.6766239851506308e-16 -1.0000000000000002 4.3718440890891458e-16 1.0491607582707729e-14</Rotation>
+<Translation>0.46555135470855474 0 0.72945459716872729</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Elbow_01-1" uid="Franka_Research_3_v2_Link_Elbow_01-1" entityUid="Franka_Research_3_v2_Link_Elbow_01*:*Standard">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>5.9997867550836408e-15 -0.00099999999999988098 0.64699999999999924</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Elbow_02-2" uid="Franka_Research_3_v2_Link_Elbow_02-2" entityUid="Franka_Research_3_v2_Link_Elbow_02*:*Standard">
+<Transform>
+<Rotation>1.0658141036401503e-14 1 2.6766239851506821e-16 4.3718440890891286e-16 2.6766239851506298e-16 -1 -1 1.0658141036401503e-14 -4.3718440890890926e-16</Rotation>
+<Translation>0.082551354708562147 0 0.64695162123008387</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Shoulder_01-1" uid="Franka_Research_3_v2_Link_Shoulder_01-1" entityUid="Franka_Research_3_v2_Link_Shoulder_01*:*Standard">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0.3319999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Wrist-1" uid="Franka_Research_3_v2_Link_Wrist-1" entityUid="Franka_Research_3_v2_Link_Wrist*:*Standard">
+<Transform>
+<Rotation>1 4.0759597777835706e-11 -1.0587212537664021e-14 -1.0587212537724358e-14 1.4804151834810266e-15 -1 -4.0759597777835706e-11 1 1.480415183912557e-15</Rotation>
+<Translation>0.46545459716872756 0.0013000000000130889 0.72955135470744825</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Shoulder_02-1" uid="Franka_Research_3_v2_Link_Shoulder_02-1" entityUid="Franka_Research_3_v2_Link_Shoulder_02*:*Standard">
+<Transform>
+<Rotation>1 0 0 0 1.7860593870565704e-16 0.99999999999999989 0 -1 1.7860593870565704e-16</Rotation>
+<Translation>6.0216409769511074e-15 -0.0010000000000000035 0.3319999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Franka_Research_3_v2_Link_Flange-1" uid="Franka_Research_3_v2_Link_Flange-1" entityUid="Franka_Research_3_v2_Link_Flange*:*Standard">
+<Transform>
+<Rotation>0.70710678118654624 0.70710678118654913 -2.8829048333797248e-11 0.70710678118654913 -0.70710678118654624 -2.8845972203020987e-11 -4.0782398126657561e-11 1.1966982691933275e-14 -1</Rotation>
+<Translation>0.55345459716872358 0.0013010000000117626 0.73035459716872864</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Deckungsgleich11">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_BaseLink_Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_moded</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Deckungsgleich12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_BaseLink_Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_moded</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Deckungsgleich13">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_BaseLink_Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_moded</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="重合1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_BaseLink_Base-1</Uid>
+</InstancePath>
+<Position>-0.04979999999999752 -7.283230072826362e-16 0.14000000000000018</Position>
+<Axis>1.7457406694215629e-14 3.4914813388434142e-15 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_01-1</Uid>
+</InstancePath>
+<Position>0 0 -0.192</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心1">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_BaseLink_Base-1</Uid>
+</InstancePath>
+<Position>2.4440369371901902e-15 4.8880738743807799e-16 0.14000000000000001</Position>
+<Axis>-1.7457406694215629e-14 -3.4914813388434142e-15 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_01-1</Uid>
+</InstancePath>
+<Position>0 0 -0.192</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="同心2">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_01-1</Uid>
+</InstancePath>
+<Position>0 -0.00049999999999998396 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_02-1</Uid>
+</InstancePath>
+<Position>0 0 0.00049999999999998386</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="重合4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_01-1</Uid>
+</InstancePath>
+<Position>0 -0.00050000000000000001 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_02-1</Uid>
+</InstancePath>
+<Position>0 0 0.0004999999999999999</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="重合6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_02-1</Uid>
+</InstancePath>
+<Position>0 -0.19200000000000006 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_01-1</Uid>
+</InstancePath>
+<Position>0 0 -0.123</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心4">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Shoulder_02-1</Uid>
+</InstancePath>
+<Position>0 -0.19200000000000006 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_01-1</Uid>
+</InstancePath>
+<Position>0 0 -0.123</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="重合8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_01-1</Uid>
+</InstancePath>
+<Position>0.078255426360787694 0.00050000000000000001 -0.056070672668883992</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_02-2</Uid>
+</InstancePath>
+<Position>-0.0042475495778524497 0.055973915129052601 0.00050000000000000001</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心5">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_01-1</Uid>
+</InstancePath>
+<Position>0.082502975938640102 0.00050000000000000001 -4.8378769915369269e-05</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_02-2</Uid>
+</InstancePath>
+<Position>0 -4.8378769916035402e-05 0.00050000000000000001</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="重合10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_02-2</Uid>
+</InstancePath>
+<Position>-0.082502975938640088 0.12290324246016861 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_LowerArm-1</Uid>
+</InstancePath>
+<Position>0 1.2650601435189341e-16 -0.26009675753983114</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心6">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Elbow_02-2</Uid>
+</InstancePath>
+<Position>-0.082502975938640088 0.12290324246016861 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_LowerArm-1</Uid>
+</InstancePath>
+<Position>0 1.2650601435189341e-16 -0.26009675753983114</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="重合12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_LowerArm-1</Uid>
+</InstancePath>
+<Position>-0.05513223601441164 0.017701000000011853 0.069074911019390062</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Wrist-1</Uid>
+</InstancePath>
+<Position>0 -9.6757538720959602e-05 -0.016400999999998653</Position>
+<Axis>-1.0881373401086555e-14 1.8087871900827504e-15 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心7">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_LowerArm-1</Uid>
+</InstancePath>
+<Position>0 0.017701000000011853 -9.6757539830960582e-05</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Wrist-1</Uid>
+</InstancePath>
+<Position>0 -9.6757538720848579e-05 -0.016700999999998651</Position>
+<Axis>-1.0881373401086555e-14 1.8087871900827504e-15 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="重合14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Wrist-1</Uid>
+</InstancePath>
+<Position>0.052000000002016711 -0.049546757536600761 -9.9999999928629402e-07</Position>
+<Axis>4.077707128929395e-11 -1 -1.6010358760382197e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Flange-1</Uid>
+</InstancePath>
+<Position>0.027223611077736187 0.027223611075681942 0.050349999998889561</Position>
+<Axis>-4.0790021801517355e-11 -2.5057775953023711e-16 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="同心8">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Wrist-1</Uid>
+</InstancePath>
+<Position>0.08800000000201641 -0.049546757535132824 -9.9999999950530286e-07</Position>
+<Axis>-4.0773580866757247e-11 1 -1.8904454293199355e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Franka_Research_3_v2_Link_Flange-1</Uid>
+</InstancePath>
+<Position>2.0538015732540771e-12 0 0.050350000000000006</Position>
+<Axis>-4.0790021801517355e-11 -2.5057775953023711e-16 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Franka_Research_3_v2_BaseLink_Base" uid="Franka_Research_3_v2_BaseLink_Base*:*Standard" version="184">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_BaseLink_Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.5345831984828626</Mass>
+<CenterOfMass>-0.02572139103811653 -0.00014024960348316438 0.058323610738776607</CenterOfMass>
+<Inertia>0.0069630459271396231 0.0097929239432285615 0.0089126100458801465 -1.0729501166190499e-05 -0.0011986768009026808 -7.8943945664825201e-06</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_BaseLink_Base_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Elbow_01" uid="Franka_Research_3_v2_Link_Elbow_01*:*Standard" version="131">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Elbow_01.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.8627932229770172</Mass>
+<CenterOfMass>0.041671913239511527 0.024147818465348428 -0.037666916145083738</CenterOfMass>
+<Inertia>0.0064883207192621348 0.0080530402463158852 0.0067854004365532289 -0.0016536273870380882 -0.0027167901645950223 -0.001792218488676366</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Elbow_01_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Elbow_02" uid="Franka_Research_3_v2_Link_Elbow_02*:*Standard" version="106">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Elbow_02.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.8627939759231209</Mass>
+<CenterOfMass>-0.040831406437170925 0.037570603428159564 0.024147786784401205</CenterOfMass>
+<Inertia>0.0064883902991192668 0.0067853451412311343 0.0080530483038847075 0.001653645606502799 -0.001792229223746571 0.0027167808548096942</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Elbow_02_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Flange" uid="Franka_Research_3_v2_Link_Flange*:*Standard" version="112">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Flange.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.3895276733171667</Mass>
+<CenterOfMass>0.0093493240337265467 0.0092282420575592033 0.076910651388738857</CenterOfMass>
+<Inertia>0.00036243457478950811 0.00036261024550271963 0.00057655687162072589 -2.1237891207269901e-05 -2.2462764300458191e-05 -0.00010712963315531452</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Flange_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.5" g="0.5" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_LowerArm" uid="Franka_Research_3_v2_Link_LowerArm*:*Standard" version="111">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_LowerArm.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.8336286561950339</Mass>
+<CenterOfMass>-1.1264664598318854e-06 0.044286653030412106 -0.11571743754984282</CenterOfMass>
+<Inertia>0.022638372109338889 0.020412765683923351 0.0042487815083420101 -0.0051515486556022675 -1.5072683598678127e-07 2.9358118075331936e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_LowerArm_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Shoulder_01" uid="Franka_Research_3_v2_Link_Shoulder_01*:*Standard" version="133">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Shoulder_01.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.4104574551050124</Mass>
+<CenterOfMass>-4.7952328635550947e-07 -0.034117734188371822 -0.067218942608880602</CenterOfMass>
+<Inertia>0.015648145739552779 0.01361755647040924 0.005648730435014928 0.0040783476447144558 -7.3350268038359989e-08 4.4424487249617715e-09</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Shoulder_01_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Shoulder_02" uid="Franka_Research_3_v2_Link_Shoulder_02*:*Standard" version="116">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Shoulder_02.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.4104561643987794</Mass>
+<CenterOfMass>-5.0797238067841878e-07 -0.06721971144734501 0.034117707946734757</CenterOfMass>
+<Inertia>0.015648231503342144 0.0056487326881656122 0.01361763260812209 -0.004078407889047125 -1.1714522449727677e-09 2.5868518689157054e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Shoulder_02_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Franka_Research_3_v2_Link_Wrist" uid="Franka_Research_3_v2_Link_Wrist*:*Standard" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Franka_Research_3_v2_Link_Wrist.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.2525936012138847</Mass>
+<CenterOfMass>0.053069495461982967 0.0077374872878502813 0.0069038651629686303</CenterOfMass>
+<Inertia>0.0018548550189280836 0.003223170995041737 0.0038730684596203807 5.0584012579658265e-05 0.00034775542710367192 -0.00020284007352691234</Inertia>
+</MassProperties>
+<GeometryFile name="Franka_Research_3_v2_Link_Wrist_Standard_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
